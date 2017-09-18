@@ -58,4 +58,5 @@
     + State: `ui`
     + Components:
         + `SpotSearchIndexItem`
+        + `MapContainer` + `Map`
         + State: none
