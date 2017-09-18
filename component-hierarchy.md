@@ -25,11 +25,18 @@
 
 + `SpotShowContainer` + `SpotShow`
     + Route: `/#/spots/:spotId`
-    + State: `spots[:id], users[:id]`, `ui`
+    + State: `spots[:id]`, `users[:id]`, `ui`
+    + Components:
+        + `ReviewIndexContainer` + `ReviewIndex`
+            + Route: `/#/spots/:spotId/reviews`
+            + State: `spots[:id]`, `users[:id]`, `reviews[:id]`, `ui`
+        + `ReviewFormContainer` + `ReviewForm`
+            + Route: `/#/spots/:spotId/reviews/new`
+            + State: `errors.reviewForm`
 
 + `SpotFormContainer` + `SpotForm`
     + Route: `/#/spots/new`
-    + State `errors.spotForm`
+    + State: `errors.spotForm`
 
 ## Bookings
 + `BookingIndexContainer` + `BookingIndex`
