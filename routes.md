@@ -1,0 +1,25 @@
+# Routes
+
+## API Endpoints
+
+### `users`
++ `POST /api/users` - sign up
+
+### `spots`
++ `GET /api/spots` - returns spots and map from the Spot Search feature
++ `GET /api/spots/:id` - returns spot
++ `POST /api/spots` - creates a spot
++ `PATCH /api/spots/:id` - edit a spot
++ `DELETE /api/spots/:id` - remove a spot
+
+### `reviews`
++ `GET /api/spots/:id/reviews` - returns a spot's reviews
++ `POST /api/spots/:id/reviews` - creates a review
++ `PATCH /api/spots/:spotId/reviews/:reviewId` - edit a review
++ `DELETE /api/spots/:spotId/reviews/:reviewId` - remove a review
+
+### `bookings`
++ `GET /api/users/:id/bookings` - returns a users's bookings
++ `POST /api/users/:id/bookings` - creates a booking
++ `PATCH /api/users/:userId/bookings/bookingId` - edit a booking
++ `DELETE /api/spots/:userId/bookings/:bookingId` - remove a booking
