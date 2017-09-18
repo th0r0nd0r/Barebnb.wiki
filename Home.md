@@ -2,7 +2,7 @@ Welcome to the altbnb wiki!
 
 # Altbnb Proposal
 
-[Altbnb Heroku]
+[Altbnb Heroku]()
 
 + [MVP List](Mvp-list)
 + [Schema](schema)
