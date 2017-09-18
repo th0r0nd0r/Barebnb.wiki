@@ -39,4 +39,19 @@
 + `spot_id` references `spots`
 + index on `[:spot_id, :author_id], unique: true`
 
+## `bookings`
+
+| column name | data type | details |
+| --- | --- | --- |
+`id`|integer|not null, primary key
+`user_id`|integer|not null, indexed, foreign key
+`spot_id`|integer|not null, indexed, foreign key
+`checkin`|datetime|not null
+`checkout`|datetime|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+
++ `user_id` references `users`
++ `spot_id` references `spots`
++ index on `[:spot_id, :author_id], unique: true`
 
