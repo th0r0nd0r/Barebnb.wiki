@@ -2,14 +2,15 @@
     {
       entities: {
         spots: {
+            reviews: [1,54,2], 
             1: {
             id: 1,
             title: "Disney Castle",
             body: "Great location- right next to the small world ride.",
             author_id: 12,
-            reviews: "Elegant interior!"
             img_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Cinderella_Castle_2013_Wade.jpg/1200px-
     Cinderella_Castle_2013_Wade.jpg"
+            
         
           },
           2: {
