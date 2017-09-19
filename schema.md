@@ -6,11 +6,12 @@
 | `id` | integer | not null, primary key|
 `username`|string|not null, indexed
 `email`|string|not null, indexed, unique
-`img_url`|string|no extra constraints
+`img_url`|string|not null
 `password_digest`|string|not null
 `session_token`|string|not null, indexed, unique
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
++ `img_url` has a default image at the database level
 
 ## `spots`
 
@@ -20,10 +21,10 @@
 `title`|string|not null
 `body`|string|not null
 `img_url`|string|not null
-`author_id`|integer|not null, indexed, foreign key
+`host_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
-+ `author_id` references `users`
++ `host_id` references `users`
 
 ## `reviews`
 
@@ -44,14 +45,14 @@
 | column name | data type | details |
 | --- | --- | --- |
 `id`|integer|not null, primary key
-`user_id`|integer|not null, indexed, foreign key
+`guest_id`|integer|not null, indexed, foreign key
 `spot_id`|integer|not null, indexed, foreign key
 `checkin`|datetime|not null
 `checkout`|datetime|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-+ `user_id` references `users`
++ `guest_id` references `users`
 + `spot_id` references `spots`
 + index on `[:spot_id, :author_id], unique: true`
 
