@@ -18,8 +18,8 @@
 + `DELETE /api/spots/:spotId/reviews/:reviewId` - remove a review
 
 ### `bookings`
-+ `GET /api/users/:id/bookings` - returns a users's bookings
-+ `POST /api/users/:id/bookings` - creates a booking
++ `GET /api/users/:userId/bookings` - returns a users's bookings
++ `POST /api/users/:userId/bookings` - creates a booking
 + `PATCH /api/users/:userId/bookings/:bookingId` - edit a booking
 + `DELETE /api/spots/:userId/bookings/:bookingId` - remove a booking
 
