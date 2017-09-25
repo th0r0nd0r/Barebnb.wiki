@@ -1,5 +1,5 @@
 # MVP List
-Altbnb, an Airbnb clone, is a peer-to-peer vacation rental application that allows users to rent out their converted camper-vans, yurts, sheds, and other alternative living spaces directly to other users.
+Barebnb, an Airbnb clone, is a peer-to-peer vacation rental application that allows users to rent out their converted camper-vans, yurts, sheds, and other alternative living spaces directly to other users.
 
 ## 1. New account creation, login, and guest/demo login
 ## 2. A production README
