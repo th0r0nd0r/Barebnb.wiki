@@ -1,6 +1,6 @@
-Welcome to the altbnb wiki!
+Welcome to the Barebnb wiki!
 
-# Altbnb Proposal
+# Barebnb Proposal
 
 [Altbnb Heroku](https://barebnb.herokuapp.com/#/)
 
