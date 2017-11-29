@@ -2,7 +2,7 @@ Welcome to the Barebnb wiki!
 
 # Barebnb Proposal
 
-[Altbnb Heroku](https://barebnb.herokuapp.com/#/)
+[Barebnb Heroku](https://barebnb.herokuapp.com/#/)
 
 + [MVP List](Mvp-list)
 + [Schema](schema)
